@@ -9,9 +9,8 @@ name: CI
 # ueber main — genau so kam main nach dem MCP-Stack rot heraus. Ohne diesen
 # Trigger bleibt nur, es von Hand zu pruefen.
 on:
-  pull_request:
   push:
-    branches: [ main ]
+    branches: ["**"]
 
 permissions:
   contents: read
